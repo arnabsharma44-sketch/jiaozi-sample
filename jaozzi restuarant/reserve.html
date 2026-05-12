@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JIAOZI | Reserve</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Fixed Navbar -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a class="brand" href="index.html" aria-label="JIAOZI Home">
+          <span class="brand-mark">●</span>
+          <span class="brand-name">JIAOZI</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a href="menu.html">Menu</a>
+          <a href="order.html">Order</a>
+          <a href="reserve.html">Reserve</a>
+          <a href="outlets.html">Outlets</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Floating Cart Button -->
+    <a class="cart-fab" href="order.html" aria-label="Cart">Cart ₹0</a>
+
+    <main class="page">
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Reserve a Table</h2>
+            <p>Tap the button to open WhatsApp with a pre-filled message.</p>
+          </div>
+
+          <div class="card reserve-card">
+            <form class="form-grid" action="#" method="post">
+              <div class="field">
+                <label for="rName">Name</label>
+                <input
+                  id="rName"
+                  name="name"
+                  type="text"
+                  placeholder="Your name"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="rPhone">Phone Number</label>
+                <input
+                  id="rPhone"
+                  name="phone"
+                  type="tel"
+                  placeholder="e.g. 98xxxxxx10"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="rGuests">Number of Guests</label>
+                <input
+                  id="rGuests"
+                  name="guests"
+                  type="number"
+                  min="1"
+                  max="30"
+                  placeholder="e.g. 4"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="rDate">Date</label>
+                <input id="rDate" name="date" type="date" required />
+              </div>
+
+              <div class="field">
+                <label for="rTime">Time</label>
+                <input id="rTime" name="time" type="time" required />
+              </div>
+
+              <div class="field">
+                <label for="rType">Table Type</label>
+                <select id="rType" name="table_type" required>
+                  <option value="" selected disabled>Select a table type</option>
+                  <option value="Casual">Casual</option>
+                  <option value="Date">Date</option>
+                  <option value="Get Together">Get Together</option>
+                  <option value="Family">Family</option>
+                  <option value="Business Meeting">Business Meeting</option>
+                </select>
+              </div>
+
+              <div class="field field-full">
+                <!-- IMPORTANT:
+                  Replace REPLACE_WITH_NUMBER with your WhatsApp number in international format.
+                  Example (India): 919876543210
+                -->
+                <a
+                  class="btn btn-primary btn-full"
+                  href="https://wa.me/REPLACE_WITH_NUMBER?text=Hello%20JIAOZI%2C%20I%20want%20to%20reserve%20a%20table.%0A%0AName%3A%20%0APhone%3A%20%0AGuests%3A%20%0ADate%3A%20%0ATime%3A%20%0ATable%20Type%3A%20"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Reserve via WhatsApp
+                </a>
+
+                <p class="hint">
+                  Tip: Fill the form for reference, then edit the WhatsApp message before sending.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 JIAOZI. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

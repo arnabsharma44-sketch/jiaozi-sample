@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JIAOZI | Order From Table</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Fixed Navbar -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a class="brand" href="index.html" aria-label="JIAOZI Home">
+          <span class="brand-mark">●</span>
+          <span class="brand-name">JIAOZI</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a href="menu.html">Menu</a>
+          <a href="order.html">Order</a>
+          <a href="reserve.html">Reserve</a>
+          <a href="outlets.html">Outlets</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Floating Cart Button -->
+    <a class="cart-fab" href="order.html" aria-label="Cart">Cart ₹0</a>
+
+    <main class="page">
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Order From Your Table</h2>
+            <p>Enter your name and table number, then add items below.</p>
+          </div>
+
+          <!-- Compact form card -->
+          <div class="card order-card">
+            <form class="form-grid" action="#" method="post">
+              <div class="field">
+                <label for="custName">Name</label>
+                <input id="custName" name="name" type="text" placeholder="Your name" required />
+              </div>
+
+              <div class="field">
+                <label for="tableNo">Table Number</label>
+                <input id="tableNo" name="table" type="text" inputmode="numeric" placeholder="e.g. 12" required />
+              </div>
+
+              <div class="field field-full">
+                <button class="btn btn-primary btn-full" type="submit">
+                  Confirm Table
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Horizontal scroll menu -->
+          <div class="scroll-head">
+            <h3 class="subhead">Popular Items</h3>
+            <p class="subtext">Swipe horizontally to browse.</p>
+          </div>
+
+          <div class="scroll-row" aria-label="Horizontal menu items">
+            <article class="mini-card">
+              <img
+                class="mini-img"
+                src="https://images.unsplash.com/photo-1540713434306-58505cf1b6fc?auto=format&fit=crop&w=900&q=60"
+                alt="Classic Veg Jiaozi"
+              />
+              <div class="mini-body">
+                <div class="mini-top">
+                  <h4>Classic Veg Jiaozi</h4>
+                  <span class="mini-price">₹149</span>
+                </div>
+                <button class="add-btn" type="button">Add</button>
+              </div>
+            </article>
+
+            <article class="mini-card">
+              <img
+                class="mini-img"
+                src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=60"
+                alt="Spicy Chicken Dumplings"
+              />
+              <div class="mini-body">
+                <div class="mini-top">
+                  <h4>Spicy Chicken</h4>
+                  <span class="mini-price">₹189</span>
+                </div>
+                <button class="add-btn" type="button">Add</button>
+              </div>
+            </article>
+
+            <article class="mini-card">
+              <img
+                class="mini-img"
+                src="https://images.unsplash.com/photo-1604908176997-125f25cc500f?auto=format&fit=crop&w=900&q=60"
+                alt="Crispy Fried Jiaozi"
+              />
+              <div class="mini-body">
+                <div class="mini-top">
+                  <h4>Crispy Fried</h4>
+                  <span class="mini-price">₹169</span>
+                </div>
+                <button class="add-btn" type="button">Add</button>
+              </div>
+            </article>
+
+            <article class="mini-card">
+              <img
+                class="mini-img"
+                src="https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=60"
+                alt="Soy Garlic Noodles"
+              />
+              <div class="mini-body">
+                <div class="mini-top">
+                  <h4>Soy Garlic Noodles</h4>
+                  <span class="mini-price">₹219</span>
+                </div>
+                <button class="add-btn" type="button">Add</button>
+              </div>
+            </article>
+
+            <article class="mini-card">
+              <img
+                class="mini-img"
+                src="https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&fit=crop&w=900&q=60"
+                alt="Hot & Sour Soup"
+              />
+              <div class="mini-body">
+                <div class="mini-top">
+                  <h4>Hot & Sour Soup</h4>
+                  <span class="mini-price">₹129</span>
+                </div>
+                <button class="add-btn" type="button">Add</button>
+              </div>
+            </article>
+
+            <article class="mini-card">
+              <img
+                class="mini-img"
+                src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=900&q=60"
+                alt="Chili Oil Dip"
+              />
+              <div class="mini-body">
+                <div class="mini-top">
+                  <h4>Chili Oil Dip</h4>
+                  <span class="mini-price">₹39</span>
+                </div>
+                <button class="add-btn" type="button">Add</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="note card note-card">
+            Note: “Add” buttons are UI-only (no JavaScript as requested).
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 JIAOZI. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

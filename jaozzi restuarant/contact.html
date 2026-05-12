@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JIAOZI | Contact</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Fixed Navbar -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a class="brand" href="index.html" aria-label="JIAOZI Home">
+          <span class="brand-mark">●</span>
+          <span class="brand-name">JIAOZI</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a href="menu.html">Menu</a>
+          <a href="order.html">Order</a>
+          <a href="reserve.html">Reserve</a>
+          <a href="outlets.html">Outlets</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Floating Cart Button -->
+    <a class="cart-fab" href="order.html" aria-label="Cart">Cart ₹0</a>
+
+    <main class="page">
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Contact Us</h2>
+            <p>Send us a message — we’ll get back soon.</p>
+          </div>
+
+          <div class="card contact-card">
+            <form class="contact-form" action="#" method="post">
+              <div class="field">
+                <label for="cName">Name</label>
+                <input id="cName" name="name" type="text" placeholder="Your name" required />
+              </div>
+
+              <div class="field">
+                <label for="cEmail">Email</label>
+                <input id="cEmail" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+
+              <div class="field">
+                <label for="cMsg">Message</label>
+                <textarea
+                  id="cMsg"
+                  name="message"
+                  rows="6"
+                  placeholder="Write your message..."
+                  required
+                ></textarea>
+              </div>
+
+              <button class="btn btn-primary btn-full" type="submit">
+                Submit
+              </button>
+
+              <p class="hint">
+                Note: This is a static site (no JavaScript/backend). Hook it to a backend later if needed.
+              </p>
+            </form>
+          </div>
+
+          <div class="contact-info">
+            <div class="info-chip">
+              <span class="chip-title">Phone</span>
+              <span class="chip-value">+91 98xxxxxx10</span>
+            </div>
+            <div class="info-chip">
+              <span class="chip-title">Email</span>
+              <span class="chip-value">support@jiaozi.com</span>
+            </div>
+            <div class="info-chip">
+              <span class="chip-title">Hours</span>
+              <span class="chip-value">11:00 AM – 11:00 PM</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 JIAOZI. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

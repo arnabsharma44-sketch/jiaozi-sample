@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JIAOZI | Home</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Fixed Navbar -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a class="brand" href="index.html" aria-label="JIAOZI Home">
+          <span class="brand-mark">●</span>
+          <span class="brand-name">JIAOZI</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a href="menu.html">Menu</a>
+          <a href="order.html">Order</a>
+          <a href="reserve.html">Reserve</a>
+          <a href="outlets.html">Outlets</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Floating Cart Button -->
+    <a class="cart-fab" href="order.html" aria-label="Cart">Cart ₹0</a>
+
+    <main>
+      <section class="hero">
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata">
+          <source src="video/bg.mp4" type="video/mp4" />
+        </video>
+
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <div class="hero-content container">
+          <div>
+            <h1>JIAOZI</h1>
+            <p>Modern dumplings, bold flavors — served fast.</p>
+            <a class="btn btn-primary" href="menu.html">Order Now</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Welcome</h2>
+            <p>Use the navbar to explore Menu, Order, Reservations, Outlets, Reviews and Contact.</p>
+          </div>
+
+          <div class="card" style="padding: 18px;">
+            This is the home page. Next step we’ll build <b>menu.html</b> with modern compact food cards.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 JIAOZI. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
