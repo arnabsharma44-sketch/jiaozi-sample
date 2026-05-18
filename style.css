@@ -90,6 +90,27 @@ img{ max-width: 100%; display: block; }
   background: rgba(255,255,255,0.10);
 }
 
+/* Hamburger Menu */
+.hamburger{
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+}
+.hamburger span{
+  width: 24px;
+  height: 2.5px;
+  background: #fff;
+  border-radius: 2px;
+  transition: var(--transition);
+}
+.hamburger:hover span{
+  background: rgba(255,255,255,0.9);
+}
+
 /* Floating Cart */
 .cart-fab{
   position: fixed;
@@ -221,7 +242,35 @@ img{ max-width: 100%; display: block; }
   .hero{ min-height: 480px; height: 72vh; }
 }
 @media (max-width: 640px){
-  .nav-links{ display: none; } /* compact mobile */
+  /* Show hamburger menu on mobile */
+  .hamburger{ display: flex; }
+  
+  /* Mobile dropdown menu */
+  .nav-links{
+    position: absolute;
+    top: var(--nav-h);
+    left: 0;
+    right: 0;
+    background: var(--blue);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    flex-direction: column;
+    gap: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height var(--transition);
+  }
+  .nav-links.active{
+    max-height: 300px;
+  }
+  .nav-links a{
+    padding: 14px 16px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    font-size: 14px;
+  }
+  .nav-links a:hover{
+    background: rgba(255,255,255,0.15);
+  }
+  
   .hero{ min-height: 440px; }
 }
 /* Menu page */
